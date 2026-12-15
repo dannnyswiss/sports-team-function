@@ -45,3 +45,7 @@ Then open `http://localhost:7121/api/teams`. No function key is needed when runn
 ```
 dotnet test
 ```
+
+## License
+
+View-only: you may read this code, but not use it without permission. See [LICENSE](LICENSE).
